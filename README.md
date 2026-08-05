@@ -26,8 +26,6 @@
 ## 🚀 Projects
 - Portfolio Website 
       - https://premtiwari07.github.io/portfolio/
-- AI Fake News Detector
-      -https://ai-fake-news-detector-el5g.onrender.com/
 -  Research Paper
       -**[Crop Disease Detection using Deep Learning Techniques](CROP%20DISEASE%20DETECTION.pdf)**
 ##
