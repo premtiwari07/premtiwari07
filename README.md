@@ -24,6 +24,8 @@
 - SQL
 
 ## 🚀 Projects
+- AI Fake News Detector Website
+      - https://ai-fake-news-detector-60q6.onrender.com/
 - Portfolio Website 
       - https://premtiwari07.github.io/portfolio/
 -  Research Paper
