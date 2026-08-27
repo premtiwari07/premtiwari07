@@ -26,7 +26,9 @@
 ## 🚀 Projects
 - AI Fake News Detector Website
       - https://ai-fake-news-detector-60q6.onrender.com/
-- Portfolio Website 
+- AI Phishing Mail Detector
+      - https://ai-phishing-email-detector-odsc.onrender.com/
+- Portfolio Website
       - https://premtiwari07.github.io/portfolio/
 -  Research Paper
       -**[Crop Disease Detection using Deep Learning Techniques](CROP%20DISEASE%20DETECTION.pdf)**
