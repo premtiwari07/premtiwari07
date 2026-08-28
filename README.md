@@ -13,6 +13,7 @@
 - HTML
 - CSS
 - JavaScript
+- SQL
 - Git
 - GitHub
 
@@ -21,7 +22,6 @@
 - Machine Learning
 - Python
 - DSA
-- SQL
 
 ## 🚀 Projects
 - AI Fake News Detector Website
