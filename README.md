@@ -1,23 +1,17 @@
 <h1 align="center">Hi 👋, I'm Prem Kumar Tiwari</h1>
 <p align="center">
-  AI/ML Developer · Building intelligent web applications
+  Student & aspiring AI Engineer · Learning by building real projects
 </p>
-
-<p align="center">
-  <a href="https://premtiwari07.github.io/portfolio/">Portfolio</a> ·
-  <a href="[your LinkedIn URL]">LinkedIn</a> ·
-  <a href="mailto:[your email]">Email</a>
-</p>
-
----
 
 ## 👨‍💻 About Me
 
-- 🤖 I build machine learning models and turn them into working web apps
-- 🔐 Working on AI for real-world problems like fake news and phishing detection
-- 🔬 Published research on crop disease detection using deep learning
-- 💻 Currently sharpening my frontend skills to build complete products end to end
-- 🎯 Aiming to grow into an AI Engineer and Full Stack Developer
+- 🌱 I'm a student who learns best by building, so I turn what I study into working projects
+- 🤖 I've built ML-powered web apps like a fake news detector and a phishing email detector
+- 🔬 I've written a research paper on crop disease detection using deep learning
+- 💻 I'm currently learning frontend development so I can build complete products end to end
+- 🎯 My goal is to become an AI Engineer and Full Stack Developer
+- 🚀 Next, I plan to build more AI projects, strengthen my DSA, and contribute to open source
+- 🤝 I'm eager to learn, collaborate, and take on opportunities that help me grow
 
 ## 🛠 Tech Stack
 
